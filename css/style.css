@@ -683,3 +683,12 @@ body { background: var(--cream); color: var(--ink); }
   scroll-snap-type: none !important;
   cursor: grabbing;
 }
+
+
+/* Mobile navigation removed: keep the header clean on small screens. */
+@media (max-width: 760px) {
+  .site-header .main-nav,
+  .site-header .menu-toggle {
+    display: none !important;
+  }
+}
